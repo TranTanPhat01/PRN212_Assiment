@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\researchprojectmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\researchprojectmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\bal\\service\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|solutionrelative:bal\\service\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\repository\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\researchprojectmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\researchprojectmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\bal\\service\\researcherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|solutionrelative:bal\\service\\researcherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\bal\\service\\researchprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|solutionrelative:bal\\service\\researchprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\repository\\researchprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\researchprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\repository\\researcherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\researcherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\models\\su25researchdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\models\\su25researchdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\bal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BE5EC73-911A-4FE6-A714-A7B4DCF48545}|BAL\\BAL.csproj|solutionrelative:bal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE30F3C-F4BF-4CE0-AD2E-312C59A72E57}|DAL\\DAL.csproj|solutionrelative:dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|d:\\fpt_su25\\prn212_hoclai\\a\\pe_prn212_su25_trialtest_trantanphat\\researchprojectmanagement_se183798\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF622F2C-1C25-4CC8-B621-D4D436422590}|ResearchProjectManagement_SE183798\\ResearchProjectManagement_SE183798.csproj|solutionrelative:researchprojectmanagement_se183798\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 440,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 6,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResearchProjectManagementWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml.cs",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAAwC8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:00:16.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAC4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:27:08.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserAccountRepository.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\UserAccountRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\UserAccountRepository.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\UserAccountRepository.cs",
+              "RelativeToolTip": "DAL\\Repository\\UserAccountRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:29:21.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserAccountService.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\UserAccountService.cs",
+              "RelativeDocumentMoniker": "BAL\\Service\\UserAccountService.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\UserAccountService.cs",
+              "RelativeToolTip": "BAL\\Service\\UserAccountService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwCwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:33:38.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResearchProjectManagementWindow.xaml",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\ResearchProjectManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T04:42:59.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResearchProjectService.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\ResearchProjectService.cs",
+              "RelativeDocumentMoniker": "BAL\\Service\\ResearchProjectService.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\ResearchProjectService.cs",
+              "RelativeToolTip": "BAL\\Service\\ResearchProjectService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:57:00.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResearchProjectRepository.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\ResearchProjectRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\ResearchProjectRepository.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\ResearchProjectRepository.cs",
+              "RelativeToolTip": "DAL\\Repository\\ResearchProjectRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:52:10.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResearcherService.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\ResearcherService.cs",
+              "RelativeDocumentMoniker": "BAL\\Service\\ResearcherService.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Service\\ResearcherService.cs",
+              "RelativeToolTip": "BAL\\Service\\ResearcherService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:37:37.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResearcherRepository.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\ResearcherRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\ResearcherRepository.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Repository\\ResearcherRepository.cs",
+              "RelativeToolTip": "DAL\\Repository\\ResearcherRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:36:06.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T04:25:42.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\LoginWindow.xaml",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\LoginWindow.xaml",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T04:19:40.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\App.xaml",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\App.xaml",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\App.xaml",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T04:19:48.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Su25researchDbContext.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Models\\Su25researchDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Su25researchDbContext.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Models\\Su25researchDbContext.cs",
+              "RelativeToolTip": "DAL\\Models\\Su25researchDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA3wCMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:17:18.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Class1.cs",
+              "RelativeDocumentMoniker": "BAL\\Class1.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\BAL\\Class1.cs",
+              "RelativeToolTip": "BAL\\Class1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:14:33.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "DAL\\Class1.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\DAL\\Class1.cs",
+              "RelativeToolTip": "DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:14:23.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\appsettings.json",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\appsettings.json",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\appsettings.json",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T04:12:55.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\MainWindow.xaml",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\MainWindow.xaml",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T04:11:53.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ResearchProjectManagement_SE183798\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\FPT_SU25\\PRN212_HocLai\\a\\PE_PRN212_SU25_TrialTest_TranTanPhat\\ResearchProjectManagement_SE183798\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ResearchProjectManagement_SE183798\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:11:46.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
